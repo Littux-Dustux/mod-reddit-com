@@ -110,16 +110,16 @@
 				</div>
 			</div>
 			<div id="changelog" class="StyledHtml" style="width: 100%; padding: 1em; bottom: 0;">
-				<h1>Changes to v1.2.0</h1>
+				<h1>Changes to v1.2.2 (yes, I'm still updating this)</h1>
 				<ul>
-					<li>Use old REST API for mod notes <a href="https://www.reddit.com/r/bugs/comments/1s92t29/androidios_apps_getting_mod_notes_of_a_user_is/" target="_blank">(speeds up from ~7s to ~500ms)</a></li>
-					<li>Add caching for user info and trophies</li>
-					<li>Use <code>GM_xmlhttpRequest</code> for all gql API calls (increased performance due to no CORS preflight)</li>
-					<li>Stylesheet changes for userpane (you no longer see something like 2 lines of mod notes)</li>
+					<li>Fix crash on initial load if mod mail doesn't have threadUser</li>
+					<li>Migrate <code>ReportModmailMessage</code> to gql-fed (now you can report mod mail)</li>
+					<li>Migrate <code>ChatShareUrl</code> to gql-fed (now you can copy chat link of mod mail)</li>
 				</ul>
+				<p>Visit <a href="https://www.reddit.com/r/Littux/" target="_blank">r/Littux</a> for more</p>
 			</div>
 		</div>
 	</div>
-	<script id="data" src="/js/clientRecover_v1.2.0.js"></script>
+	<script id="data" src="/js/clientRecover_v1.2.3.js"></script>
 </body>
 </html>
